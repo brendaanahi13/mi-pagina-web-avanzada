@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi página web avanzada</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  
+  <header class="bg-dark text-white text-center py-5">
+  <h1>Bienvenidos a Mi Sitio Brenda Sánchez </h1>
+  <button id="themeButton" type="button" class="btn btn-primary mt-3">
+    Contactame
+  </button>
+</header>
+
+  <!-- Contenido principal -->
+  <main class="container my-5">
+
+    <!-- Sobre mí -->
+    <section class="mb-5">
+      <h3>Sobre mí</h3>
+      <p>Hola, me llamo Brenda y soy estudiante de 7º grado 
+        en IGDS en la UTSC
+        Me gusta aprender cosas nuevas,siempre trato de dar 
+        lo mejor de mí en todo y disfruto
+        del trabajo en equipo.<br><br>
+         Soy responsable, creativa, curiosa y amigable y 
+         me encanta compartir momentos
+         con mis compañeros mientras aprendemos juntos.</p>
+    </section>
+
+    <!-- Servicios -->
+    <section class="mb-5">
+      <h3>Servicios</h3>
+      <div class="row text-center mt-3">
+        <div class="col-md-4 mb-3">
+          <div class="card p-3 shadow-sm">
+            <h5>Diseño Web</h5>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card p-3 shadow-sm">
+            <h5>Desarrollo Frontend</h5>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card p-3 shadow-sm">
+            <h5>QA</h5>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+      <h3>Contacto</h3>
+      <form id="contactForm" class="mt-3">
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Tu nombre" required>
+        </div>
+        <div class="mb-3">
+          <input type="email" class="form-control" placeholder="Tu correo" required>
+        </div>
+        <div class="mb-3">
+          <textarea class="form-control" rows="3" placeholder="Describe el servicio que requieres" required></textarea>
+        </div>
+        <button id="sendButton" type="submit" class="btn btn-primary w-100">
+          Enviar
+        </button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
